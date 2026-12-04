@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-03T11:00:05.441135+05:30",
-  "run_date_ist": "2026-12-03",
+  "updated_at": "2026-12-04T11:48:23.451012+05:30",
+  "run_date_ist": "2026-12-04",
   "schedule": "Daily 11:00 AM IST (GitHub Actions; timing can vary)",
   "news": {
-    "title": "Bombay HC Warns Civic Bodies Over Street-Vendor Panels - Urban Acres",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlVDZITGY2cmotanlFVXJWMjFIeDVRTG9VNHNtcEhsSjlCMUhtN1dlb3RTLU1tT3N1UmVlTm54OWpKbi1FM2I2cFJBSWo5UmNrNUZaWG9ka25Bb1YwaHVTcGhOWUNMMkxKdWZNR1RCVzZoRnhrd1pRNFF3?oc=5",
-    "source": "Urban Acres",
-    "published_at": "2026-12-02T21:35:19+00:00",
+    "title": "HDIL acquires land for Mumbai slum rehab project - Projects Today",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRDlkN2g1c3J6ZEJUOVROY0hwRXlRckRiTlJhN2prVWJ6c1dncXV4bXRiaDdVd2pYblZuc1hlN2hxbEJkdUJFQXFRZ0t6a3hrd29NeHpUeEUyQkJMVEowSXEwLVMydVVPZ1RNVHZhanI3SVE3OGwxamRtM1NPQl8xc19KZENTYmF1NFpvWUhPVQ?oc=5",
+    "source": "Projects Today",
+    "published_at": "2026-12-03T16:46:26+00:00",
     "kind": "Source-linked headline (not independently fact-checked)"
   },
   "new_news_today": true,
@@ -17,7 +17,7 @@
     "published_at": "2026-12-01T12:30:00+00:00",
     "kind": "Source-attributed travel headline (not independently verified)"
   },
-  "new_travel_today": true,
+  "new_travel_today": false,
   "recent_travel_titles": [
     "This Is India’s Most Scenic Road Trip—With Untouched Beaches, Lush Waterfalls, and Sacred Temples Along the Way - Travel + Leisure",
     "Asia's Most Beautiful Beach In Goa? Discover This Stunning Coastal Paradise, What Makes It Special - Asianet Newsable",
@@ -42,10 +42,10 @@
     "Mumbai - Bengaluru - Madurai - Kanyakumari: 1,800 km trip in XUV 700 - Team-BHP"
   ],
   "fashion": {
-    "title": "Beyond Winter Fashion: How India's Shawl Industry Is - Business News This Week",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORklVcFc4aVNfd3VaQkxZYm5sVWJLWHpXN3pka1ZkZEFYUDU1WXRlWjgwcGx3bll3eHpZdkpMaFNOZkRsVUxjbzRWc1Z0S05COGFMUnM0dEV2YmIyQk9iQTZYNXFDdnF4NHN4eEtjdTIxTTJPNG0zbU96d0hPSjdQcTcxY2FCR05EMjZMdWppWWFLMThiZzJGb2lZX0RXbnY1V1dFdTNEdUR2MEZybENyTnN5N0pTN3BSZVRPQ0FORzUtUXJwa0Y2RjhXUEU4cUp6Q3oyT09FaC1QVkE?oc=5",
-    "source": "Business News This Week",
-    "published_at": "2026-12-02T13:31:32+00:00",
+    "title": "Designers Rahul Mishra, Amit Aggarwal, and Simone on what will rule winter weddings this season - IndulgExpress",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUlltZmRlTGpkaHNheVpoV042dC1yM1JCUGVmVkFna1lPa3ZBSXc5RG5xeGFCVlRsQnNQNy1DMF9ubWdJNWRTSlBQbm1hRExseHFPS2NwRkVsT2Zhc0gwNE9Qd2UwSXBrZVh0MmxSeGZ6RzUyVG5kS0N0WDBPWjBUMkQ0aGxadGFnTUFSMk9DbEhxYjNNS0pWMVFKVmlGcVQ4MGFNSU5hU3BLWGpYTDdEbmFPNEd3UVpoZVdVSU5nZHlGc1BmeUYzVFFRUlo4Q0tVaFltN3kwYzVlc2R6ZzJ0UTdrVHJFbHVaSDRBZm56N3c5cF9pTDE2eWRB0gH6AUFVX3lxTE5SWW1mZGVMamRoc2F5WmhXTjZ0LXIzUkJQZWZWQWdrWU9rdkFJdzlEbnF4YUJWVGxCc1A3LUMwX25tZ0k1ZFNKUFBubWFETGx4cU9LY3BGRWxPZmFzSDA0T1B3ZTBJcGtlWHQybFJ4ZnpHNTJUbmRLQ3RYME9aMFQyRDRobFp0YWdNQVIyT0NsSHFiM01LSlYxUUpWaUZxVDgwYU1JTmFTcEtYalhMN0RuYU80R3dRWmhlV1VJTmdkeUZzUGZ5RjNUUVFSWjhDS1VoWW03eTBjNWVzZHpnMnRRN2tUckVsdVpINEFmbno3dzlwX2lMMTZ5ZEE?oc=5",
+    "source": "IndulgExpress",
+    "published_at": "2026-12-04T04:18:00+00:00",
     "kind": "Fashion headline · linked to original publication"
   },
   "recent_news_titles": [
@@ -81,7 +81,8 @@
     "Mumbai homebuyer wins MHADA lottery flat, cancels private booking; MahaRERA caps developer deduction at 2% for cancellation | Hindustan Times - Hindustan Times",
     "Vasai Sand-Mining Crackdown Disables 8 Boats, 4 Pumps - Urban Acres",
     "Central Railway to regulate trains during blocks for Panvel-Kalamboli coaching complex work - ET Infra",
-    "Bombay HC Warns Civic Bodies Over Street-Vendor Panels - Urban Acres"
+    "Bombay HC Warns Civic Bodies Over Street-Vendor Panels - Urban Acres",
+    "HDIL acquires land for Mumbai slum rehab project - Projects Today"
   ],
   "recent_fashion_titles": [
     "Shanaya Kapoor Birthday: 6 Fashion Looks That Stole the Spotlight - Bollywood Mascot",
@@ -117,15 +118,16 @@
     "Nayanthara In A Deep Green Organza Tissue Silk Saree By Anu Vardhan - IWMBuzz",
     "The Grand Reveal — Zee Media Fashion Week 2026! One of the most anticipated style showcases is almost here, bringing fresh creativity, standout glamour, and unforgettable moments. ✨ A Celebration of Fashion, Glamour & Creativity. #ZMediaFashionWee - Facebook",
     "10 Celebrity-Inspired Saree Styles to Elevate Your Wardrobe - Zoom TV",
-    "Beyond Winter Fashion: How India's Shawl Industry Is - Business News This Week"
+    "Beyond Winter Fashion: How India's Shawl Industry Is - Business News This Week",
+    "Designers Rahul Mishra, Amit Aggarwal, and Simone on what will rule winter weddings this season - IndulgExpress"
   ],
   "video": {
     "src": "/daily/today-explainer.mp4",
     "title": "NVPI Daily Property Explainer",
-    "headline": "Bombay HC Warns Civic Bodies Over Street-Vendor Panels - Urban Acres",
-    "source": "Urban Acres",
+    "headline": "HDIL acquires land for Mumbai slum rehab project - Projects Today",
+    "source": "Projects Today",
     "kind": "Original text explainer · NO actual location footage",
-    "made_at": "2026-12-03T11:00:05.441135+05:30"
+    "made_at": "2026-12-04T11:48:23.451012+05:30"
   },
   "notice": "Source headlines are attributed, not independently verified. Verify current facts before property decisions."
 }
